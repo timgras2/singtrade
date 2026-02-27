@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Local env/secrets
+.env
+.env.*
+!.env.degiro.example
+
+# Runtime output
+logs/
+data/
+pytest-cache-files-*/

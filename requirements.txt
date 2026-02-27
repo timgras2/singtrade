@@ -1,0 +1,24 @@
+# Core dependencies
+python-dotenv>=1.0.0
+requests>=2.31.0
+pyotp>=2.8.0
+
+# DeGiro API connector
+degiro-connector>=2.0.0
+
+# Timezone handling
+pytz>=2023.3
+
+# Data handling  
+urllib3>=2.0.0
+
+# Testing (optional)
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Development (optional)
+black>=23.0.0
+flake8>=6.0.0
+
+# Market Hours
+holidays>=0.36
